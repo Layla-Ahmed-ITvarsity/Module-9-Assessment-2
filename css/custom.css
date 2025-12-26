@@ -1,0 +1,527 @@
+/*=============== GENERAL ===============*/
+html{
+    font-size: 14px;
+}
+
+/*=============== RESPONSIVE ===============*/
+/* Html sizing */
+@media (min-width: 768px) {
+    html{
+        font-size: 16px;
+    }
+    
+}
+
+/* Margin adjustments, logo smaller, tagline dissapears */
+@media (max-width: 768px) {
+    .blog-header{
+        margin-top: 8rem;
+    }
+    
+    .tagline{
+        display: none;
+    }
+    
+    .logo{
+        height: 50px;
+    }
+}
+
+@media (max-width: 540px) {
+    .carouselImg {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .post-nav a {
+        padding: 0.35rem 0.8rem;
+        font-size: 0.85rem;
+    }
+}
+/*=============== HEADER + NAV BAR ===============*/
+/* Nav bar */
+nav{
+    padding-bottom: 10px;
+}
+
+/* Header accent color*/
+.header{
+    border-top: 4px solid #600121;
+}
+
+/* Tagline size adjustments + color */
+.tagline {
+    font-size: 0.7rem;
+    color: #ABABAB;
+}
+
+/* Logo hover animation */
+.logo {
+    transition: transform 0.2s ease;
+}
+
+/* Logo becomes bigger on hover */
+.logo:hover {
+    transform: scale(1.05);
+}
+
+
+/*=============== CAROUSEL ===============*/
+/* Carousel caption styling */
+.carousel-caption{
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    left:0;
+    bottom: 0;
+    padding-bottom: 2rem;
+    padding-left: 2rem;
+}
+
+/* Carousel height + overflow */
+.featured-carousel {
+    height: 550px;
+    overflow: hidden;
+}
+
+/* Carousel items sizes */
+.featured-carousel .carousel-item {
+    height: 550px;
+}
+
+/* Ensures the img fits */
+.featured-carousel img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/*=============== TEXT ===============*/
+/* Header text */
+.blog-header{
+    margin-top: 7.5rem;
+    max-width: 700px;
+}
+
+/* Accent color */
+.accent{
+    color: #600121;
+}
+
+/* Font for big text */
+.accent-font{
+ position: relative;
+}
+
+/* Adds orange line after some important hghlighted words */
+.accent-font::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 3px;
+    background-color: #ff7a18;
+    opacity: 0.4;
+}
+
+/*  */
+.editors-picks{
+    padding-top: 30px;
+    padding-bottom: 10px;
+    color: #600121;
+}
+
+/*=============== ROUND IMAGES ===============*/
+/* Scroll effect */
+.food{
+    overflow-x: scroll;
+    overflow-y: hidden;
+    white-space: nowrap;
+    margin-bottom: 2rem;
+    display: flex;
+    grid-gap: 1.5rem;
+}
+
+.editor-pick {
+    width: 120px;
+    text-align: center;
+    flex: 0 0 auto;
+}
+
+/* Resizes to squares and then circles, to avoid oval shape */
+.pick-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+/* Single image styling */
+.pick-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    will-change: transform;
+}
+
+.pick-img img:hover{
+    transform: scale(1.08);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.editor-caption {
+    bottom: -1.6rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.75rem;
+    color: #555;
+    white-space: nowrap;
+    margin-top: 0.4rem;
+    
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.editor-pick:hover .editor-caption {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/*  Mobile Fix  */
+@media (hover: none) {
+  /* On mobile, show the title instead of having to hover */
+  .editor-caption {
+    opacity: 1;
+    justify-content: flex-end; /* Moves it to the end of the flex box */
+  }
+  
+  /* Disable the "grow" effect on mobile */
+  .pick-img img:hover {
+    transform: none;
+  }
+}
+
+
+
+/*=============== CARDS / POSTS ===============*/
+.row-container{
+    max-width: 960px;
+}
+
+.card-deck .card{
+    min-width: 220px;
+}
+
+.card-text{
+    padding-top: 1rem;
+}
+
+.card-block{
+    min-height: 220px;
+}
+
+/* Added card shadow */
+.box-shadow {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Card header accent color */
+.card-header {
+    background-color: #fef4ea;
+    border: none;
+    color: #600121;
+}
+
+/* Fade up animation on load */
+.card {
+    animation: fadeUp 0.4s ease forwards;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.likes{
+    margin-right: 20px;
+    margin-top: 15px;
+    color: #007bff;
+}
+
+/* Posts Anchor */
+#postsTop {
+   position: relative;
+    top: -114px;
+    height: 1px;
+}
+
+.flexbox{
+    display: flex;
+}
+
+.gap{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+/*=============== LINKS ===============*/
+
+/* Nav bar active links */
+.main-nav a.active{
+    border-bottom: 3px solid #600121;
+}
+
+/* Gives footer links accent color */
+.accent-a{
+    color: #600121;
+}
+
+/* Footer link hover */
+.accent-a:hover{
+    color: #ffcaa3;
+}
+
+
+/*=============== ABOUT CLAIRE ===============*/
+
+/* Gives the entire section (image + text) a top margin. Mobile-friendly. */
+.claire-container{
+    margin-top: 8rem;
+}
+
+/* For bigger screens, you have a bigger margin */
+@media (min-width: 768px) {
+  .claire-container {
+    margin-top: 12rem;
+  }
+}
+
+/* Ensure the image is centered */
+.image-cont{
+    display: flex;
+    justify-content: center;
+}
+
+/* Secures the images height */
+.image-cont img{
+    max-width: 100%; 
+    height: auto;
+}
+
+/* "Meet Claire" heading */
+.feature-heading{
+    color: #600121;
+    font-size: 
+    
+}
+
+/* Increases the size of the "Meet Claire" heading */
+.feature-big{
+    font-size: 39px;
+}
+
+/* Background for Claire section */
+.claire-row {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Styling for social media buttons */
+.fab {
+    padding: 30px;
+    font-size: 30px;
+    width: 30px;
+    text-decoration: none;
+    color: #600121;
+}
+
+.fab:hover{
+    color: #ff7a18;
+}
+
+/* Margins for explore blog button */
+.explore{
+    margin-left: 30px;
+    margin-bottom: 20px;
+    background-color: #600121;
+    border: none;
+}
+
+.explore:hover{
+    background-color: #ff7a18; 
+}
+
+
+
+/*=============== STICKY NAV ===============*/
+
+/* Sticky bar styling */
+.post-filter {
+    position: sticky;
+    top: 144px;
+    z-index: 1020;
+    padding: 0.75rem 0;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Shadow to make it pop */
+    background-color: rgba(255, 255, 255, 0.97); /* Slightly transparent */
+    transition: all 0.3s ease;
+}
+
+/* Single button styling */
+.post-nav a {
+    margin: 0 1rem;
+    padding: 10px 20px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+/* Hover */
+.post-nav a:hover {
+    background-color: rgba(128, 0, 32, 0.08);
+}
+
+/* Active */
+.post-nav a.active {
+    background-color: #ffcaa3;
+    
+}
+
+/* Mobile fix */
+@media (max-width: 768px) {
+    .post-filter {
+        top: 100px;
+    }
+}
+
+
+/*=============== FOOTER ===============*/
+
+.footer-section {
+    padding-top: 6rem;
+    padding-bottom: 3rem;
+    color: #5a5a5a;
+}
+
+
+
+/*=============== DESTINATIONS SECTION ===============*/
+
+/* Container for the card. Fixes the height, border radius, overflow etc. */
+.dest-card {
+    height: 450px;
+    border-radius: 12px;
+    overflow: hidden; /* This is so the overlay doesn't go out of the card */
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+}
+
+/* Individual Backgrounds */
+.mexico{
+    background-image: url('../img/taco.jpg');
+}
+.south-africa{
+    background-image: url('../img/smash-burger.webp'); 
+}
+.france{
+    background-image: url('../img/lava-cake-big.jpg');
+}
+
+/* The Hover Effect, grows bigger */
+.dest-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+/* Overlay for text (hidden by default) */
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(96, 1, 33, 0.7);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  opacity: 0; /* Invisible before hover */
+  transition: opacity 0.4s ease;
+}
+
+/* Reveal text on hover */
+.dest-card:hover .overlay {
+  opacity: 1;
+}
+
+.overlay h3 {
+  font-weight: bold;
+}
+
+/*  Mobile Fix  */
+@media (max-width: 991px) {
+  /* On mobile, show the title instead of having to hover */
+  .overlay {
+    opacity: 1;
+    background: linear-gradient(transparent, rgba(96, 1, 33, 0.9)); /* Fade gradient from bottom up */
+    justify-content: flex-end; /* Moves it to the end of the flex box */
+  }
+  
+  /* Disable the "grow" effect on mobile */
+  .dest-card:hover {
+    transform: none;
+  }
+}
+
+
+
+/*=============== CONTACT FORM ===============*/
+
+/* Contact Section Background */
+.contact-hero {
+    /* The gradient makes the image darker so text is readable */
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../img/contact-bg.avif');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    min-height: 100vh;
+    margin-top: 7rem;
+}
+
+/* All field that are required have a star. This makes the stra orange. */
+.required{
+    color: #ff7a18;
+}
+
+/* Burgundy Submit Button */
+.btn-burgundy {
+    background-color: #600121;
+    color: white;
+    border: none;
+    transition: 0.3s;
+    padding: 10px;
+}
+
+.btn-burgundy:hover {
+    background-color: #631325;
+    color: white;
+}
+
+/* The fouth field will have a more rounder border */
+.rounded-4 {
+    border-radius: 1.5rem;
+}

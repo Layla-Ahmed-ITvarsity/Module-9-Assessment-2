@@ -1,0 +1,101 @@
+[
+  {   
+    "id": 1,
+    "title": "Best Butter Chicken in Gqeberha",
+    "image": "img/butter-chicken-curry.jpg",
+    "date": "2025-12-10",
+    "likes": 400,
+    "excerpt": "Succulent pieces of chicken cooked in a rich, creamy tomato-based curry, flavored with traditional Indian spices. This dish strikes the perfect balance between tangy, savory, and slightly sweet notes, creating a velvety, indulgent experience. Perfect when paired with naan or roti, butter chicken is a must-have for lovers of Indian cuisine.",
+    "rating": "★★★★☆"
+  },
+  {
+    "id": 2,
+    "title": "Street Tacos That Slap",
+    "image": "img/taco.jpg",
+    "date": "2025-12-16",
+    "likes": 312,
+    "excerpt": "These tacos are messy but worth it. eaturing tender, slow-cooked shredded beef seasoned with a blend of smoky cumin and chili, these tacos are served on warm, charred corn tortillas. Topped with fresh white onions, crisp cilantro, and a squeeze of zesty lime, every bite offers the perfect balance of savory meat and refreshing crunch.",
+    "rating": "★★★★☆"
+  },
+{
+    "id": 3,
+    "title": "Chocolate Lava Cake Bliss",
+    "image": "img/lava-cake-big.jpg",
+    "date": "2025-08-01",
+    "likes": 348,
+    "excerpt": "This indulgent chocolate lava cake is the kind of dessert that instantly steals the spotlight. With a soft, delicate outer layer and a rich molten centre, every bite delivers deep cocoa flavour and irresistible warmth. Served fresh from the oven, the gooey chocolate core slowly flows as you cut into it, creating the perfect balance between light cake and melted chocolate.",
+    "rating": "★★★★☆"
+  },
+{
+    "id": 4,
+    "title": "Wood-Fired Margherita Perfection",
+    "image": "img/pizza-big.jpg",
+    "date": "2025-10-20",
+    "likes": 107,
+    "excerpt": "This wood-fired Margherita pizza is simplicity done right. A thin, airy crust with just the right amount of char forms the base for bright San Marzano tomato sauce, creamy fresh mozzarella, and fragrant basil leaves. Baked at high heat, the dough puffs and blisters beautifully while the cheese melts into silky pools across the surface.",
+    "rating": "★★☆☆☆"
+  },
+{
+    "id": 5,
+    "title": "Tasty Buttery Garlic Prawns",
+    "image": "img/prawn.jpg",
+    "date": "2025-07-30",
+    "likes": 342,
+    "excerpt": "These buttery garlic prawns are pure indulgence. Plump, juicy prawns are gently pan-seared and coated in a rich garlic butter sauce that clings to every curve, finished with a hint of lemon for balance and freshness.  Soft, succulent, and packed with flavour, this dish is comfort food with a touch of elegance. Whether served with crusty bread to soak up the sauce or alongside rice, it’s the kind of plate that disappears far too quickly — and leaves you wishing for more.",
+    "rating": "★★★★☆"
+  },
+{
+    "id": 6,
+    "title": "Triple Smash Burger Supreme",
+    "image": "img/smash-burger.webp",
+    "date": "2025-11-23",
+    "likes": 409,
+    "excerpt": "This triple smash burger is bold, messy, and unapologetically indulgent. Three perfectly smashed beef patties are seared until crisp around the edges, locking in juicy flavour, then stacked high with melted cheese, fresh toppings, and a soft toasted bun. Every bite delivers that signature smash-burger crunch followed by rich, savoury goodness. It’s loud, satisfying, and absolutely worth the napkins — the kind of burger that reminds you why classics never go out of style.",
+    "rating": "★★★★★"
+  },
+{
+    "id": 7,
+    "title": "Creamy Chicken Ramen Bowl",
+    "image": "img/ramen.jpg",
+    "date": "2025-05-14",
+    "likes": 239,
+    "excerpt": "This creamy chicken ramen is pure comfort in a bowl. Silky broth, tender chicken, and springy noodles come together with layers of savoury depth and warmth. Balanced yet indulgent, it’s the perfect dish for slow evenings and chilly days — simple, soothing, and quietly impressive.",
+    "rating": "★★★☆☆"
+  },
+{
+    "id": 8,
+    "title": "The Perfect Spinach & Mushroom Risotto (Vegitarian)",
+    "image": "img/risotto.webp",
+    "date": "2024-12-29",
+    "likes": 169,
+    "excerpt": "This spinach and mushroom risotto is rich, creamy, and deeply comforting. Earthy mushrooms and tender spinach are folded into perfectly cooked rice, finished with just enough cheese to bring everything together.",
+    "rating": "★★★☆☆"
+  },
+{
+    "id": 8,
+    "title": "Refreshing Grilled Chicken Caesar Salad",
+    "image": "img/caesar.jpg",
+    "date": "2025-01-26",
+    "likes": 218,
+    "excerpt": "This grilled chicken Caesar salad strikes the perfect balance between fresh and satisfying. Crisp greens, smoky grilled chicken, and a creamy dressing come together with just enough richness to feel indulgent. It’s light, flavourful, and surprisingly filling — ideal when you want something fresh without sacrificing taste.",
+    "rating": "★★★☆☆"
+  },
+{
+    "id": 9,
+    "title": "Delicious Truffle Mushroom Pasta",
+    "image": "img/truffle-big.webp",
+    "date": "2024-11-25",
+    "likes": 305,
+    "excerpt": "Silky ribbons of pasta tossed in a rich truffle cream sauce, layered with earthy mushrooms and finished with a delicate hit of parmesan. Comforting, indulgent, and unapologetically luxurious — this is a dish that lets simple ingredients shine.",
+    "rating": "★★★★☆"
+  },
+{
+    "id": 10,
+    "title": "Scrumptious Sushi Platter",
+    "image": "img/sushi-big.jpg",
+    "date": "2024-10-30",
+    "likes": 223,
+    "excerpt": "A beautifully balanced selection of fresh nigiri, maki, and sashimi made with precision and care. Clean flavours, quality seafood, and perfect rice make this platter a reliable go-to for sushi lovers",
+    "rating": "★★★☆☆"
+  }
+]
